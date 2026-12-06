@@ -45,8 +45,10 @@ Numéro, type (pleine terre, caveau, cavurne…), état, dimensions mesurées, c
 
 <p align="center"><img src="docs/fiche-sepulture.png" alt="Fiche d’une sépulture avec sa concession, ses défunts et ses photos" width="900"></p>
 
-### 📜 Les concessions et leurs échéances
+### 📜 Les concessions, leurs actes et leurs échéances
 Concessionnaire, durée (15, 30, 50 ans ou perpétuelle), date de début et de fin, ayants droit, renouvellements et paiements. Le logiciel signale ce qui arrive à échéance dans l’année et ce qui est échu, et sort la **fiche PDF** de chaque concession.
+- **Facture du concessionnaire** en PDF, numérotée par année, avec l’en-tête de la mairie.
+- **Acte de concession** prêt à signer, adapté à l’emplacement (pleine terre, caveau, cavurne, case de columbarium), à la catégorie (individuelle, collective, familiale) et à la durée (15, 30, 50 ans ou perpétuelle).
 
 <p align="center"><img src="docs/concessions.png" alt="Liste des concessions avec leur état et leur échéance" width="900"></p>
 
